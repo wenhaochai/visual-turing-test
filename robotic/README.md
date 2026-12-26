@@ -34,7 +34,7 @@ The task texts say that three of the acceptance videos are scored. The score use
 
 ## Runs
 
-Each agent works alone in a sandbox without a network or a GPU, with numpy, scipy, OpenCV and MuJoCo. Nine models work at high effort without a time or cost limit (2026-12-24 and 25): Claude in Claude Code, Astra in Codex and Gemini in the Antigravity CLI. A run that was cut by a usage limit or a failure of our machines went on in the same conversation.
+Each agent works alone in a sandbox without a network or a GPU, with numpy, scipy, OpenCV and MuJoCo. Nine models work at high effort without a time or cost limit (2026-12-24 and 25): Claude in Claude Code, GPT Astra in Codex and Gemini in the Antigravity CLI. A run that was cut by a usage limit or a failure of our machines went on in the same conversation.
 
 The prompt:
 
