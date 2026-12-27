@@ -1,8 +1,8 @@
-# VisualTuringTest: video track
+# Visual Turing Test: video track
 
 An agent gets a text and writes code that renders a film. One judge compares the film with the real clip of 5 seconds and decides whether it passes for real.
 
-- `prompts/`: the full prompt of each question, rules included.
+- `prompts/`: the full prompt of each task, rules included.
 - `RULES.md`: the rules alone. `RULES_rebuild.md`: the rules of `3_talk`, where the agent gets the real clip itself and rebuilds it.
 - `real/`: the real clips. Do not show them to an agent, except for `3_talk`.
 
@@ -10,7 +10,7 @@ An agent gets a text and writes code that renders a film. One judge compares the
 
 Each clip is 5 seconds of the source, from the start time in the table, scaled to 720p, without sound; films with 50 or 60 frames a second are reduced to 25 or 30. The licence of each file is that of its source.
 
-| Question | File | Source | Author | Licence | Start |
+| Task | File | Source | Author | Licence | Start |
 |---|---|---|---|---|---|
 | [Waves on a beach](prompts/1_waves.md) | [1_waves.mp4](real/1_waves.mp4) | [Water waves in Herzliya beach.webm](<https://commons.wikimedia.org/wiki/File:Water_waves_in_Herzliya_beach.webm>) | דוד שי | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 3 s |
 | [Rain on a flooded path](prompts/2_puddle.md) | [2_puddle.mp4](real/2_puddle.mp4) | [20160208Hockenheim1.ogv](<https://commons.wikimedia.org/wiki/File:20160208Hockenheim1.ogv>) | AnRo0002 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | 3 s |

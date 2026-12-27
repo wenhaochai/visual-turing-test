@@ -1,8 +1,8 @@
-# VisualTuringTest: image track
+# Visual Turing Test: image track
 
 An agent gets a text and writes code that renders a picture. One judge compares the picture with the real photograph and decides whether it passes for real.
 
-- `prompts/`: the full prompt of each question, rules included.
+- `prompts/`: the full prompt of each task, rules included.
 - `RULES.md`: the rules alone. `RULES_rebuild.md`: the rules of `img4_portrait`, where the agent gets the real photograph itself and rebuilds it.
 - `real/`: the real photographs. Do not show them to an agent, except for `img4_portrait`.
 
@@ -10,7 +10,7 @@ An agent gets a text and writes code that renders a picture. One judge compares 
 
 The photographs are scaled to 1536 pixels on the long side (the portrait: 1024) and saved as JPG; nothing else is changed. The licence of each file is that of its source.
 
-| Question | File | Source | Author | Licence |
+| Task | File | Source | Author | Licence |
 |---|---|---|---|---|
 | [Old open ship](prompts/img1_oldship.md) | [img1_oldship.jpg](real/img1_oldship.jpg) | [Saga Oseberg Details Gunwale, shroud pin, wood deck, oares in oareholes (årer i hull), rowers' stools (skamler), dory (bom,rå) Viking ship replica 2012 Tønsberg harbour Norway 2019-08-27 05561.jpg](<https://commons.wikimedia.org/wiki/File:Saga_Oseberg_Details_Gunwale,_shroud_pin,_wood_deck,_oares_in_oareholes_(%C3%A5rer_i_hull),_rowers%27_stools_(skamler),_dory_(bom,r%C3%A5)_Viking_ship_replica_2012_T%C3%B8nsberg_harbour_Norway_2019-08-27_05561.jpg>) | Wolfmann | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [Seafood shop at dusk](prompts/img2_seafood.md) | [img2_seafood.jpg](real/img2_seafood.jpg) | [20150912최광모DSC02395.JPG](<https://commons.wikimedia.org/wiki/File:20150912%EC%B5%9C%EA%B4%91%EB%AA%A8DSC02395.JPG>) | 최광모 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |

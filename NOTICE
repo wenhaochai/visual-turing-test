@@ -1,4 +1,4 @@
-VisualTuringTest, robotic track: source recordings
+Visual Turing Test, robotic track: source recordings
 
 The recordings of the release robotic-v1 come from the data sets below on Hugging Face (https://huggingface.co/datasets/NAME), under the licence named beside each. Changes: single camera views were cut out and saved again, the silhouettes of the object were measured, and the recorded robot motion was put into robot.npz. The licence texts are in LICENSES/. The copyright stays with the authors of each data set.
 

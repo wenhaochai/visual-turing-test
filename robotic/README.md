@@ -1,4 +1,4 @@
-# VisualTuringTest, robotic track
+# Visual Turing Test, robotic track
 
 An agent gets three real videos of a robot scene, with the recorded motion of the robot, and writes a program that simulates the scene. The program then gets the first frame and the robot motion of other real videos of the same scene, 5 to 102 per task, which the agent has not seen, and must reproduce how the object moves. The object may move only through simulated forces.
 
